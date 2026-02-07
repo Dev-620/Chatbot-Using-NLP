@@ -1,0 +1,40 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "How are you", "Is anyone there?", "Hello", "Good day", "Hey"],
+      "responses": ["Hello! How can I help you today?", "Good to see you again!", "Hi there, how can I help?"],
+      "context_set": ""
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you later", "Goodbye", "I am leaving", "Have a Good day", "Take care"],
+      "responses": ["See you later, thanks for visiting", "Have a nice day", "Bye! Come back again soon."],
+      "context_set": ""
+    },
+    {
+      "tag": "thanks",
+      "patterns": ["Thanks", "Thank you", "That's helpful", "Thanks for the help"],
+      "responses": ["Happy to help!", "Any time!", "My pleasure"],
+      "context_set": ""
+    },
+    {
+      "tag": "hours",
+      "patterns": ["What hours are you open?", "What are your hours?", "When are you open?"],
+      "responses": ["We're open 24/7!", "Our services are available anytime."],
+      "context_set": ""
+    },
+    {
+      "tag": "about",
+      "patterns": ["Who are you?", "What do you do?", "Tell me about yourself"],
+      "responses": ["I am an AI-powered chatbot designed to help you with your queries.", "I'm your virtual assistant, here to provide information and support."],
+      "context_set": ""
+    },
+    {
+      "tag": "no_match",
+      "patterns": [],
+      "responses": ["I'm sorry, I don't understand that.", "Could you please rephrase?", "I'm still learning, can you try asking differently?"],
+      "context_set": ""
+    }
+  ]
+}
